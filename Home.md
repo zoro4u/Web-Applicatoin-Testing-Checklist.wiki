@@ -213,7 +213,7 @@ ubdomain.txt,vlnerable_links.txt, js_files.txt)
 - [ ] NoSQL injection
 - [ ] HTTP Request Smuggling​
 - [ ] Open redirect​
-- [ ] Code Injection (<h1>six2dez</h1> on stored param)
+- [ ] Code Injection on stored param
 - [ ] SSRF in previously discovered open ports
 - [ ] xmlrpc.php DOS and user enumeration
 - [ ] HTTP dangerous methods OPTIONS PUT DELETE
